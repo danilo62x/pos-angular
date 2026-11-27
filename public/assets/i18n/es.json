@@ -1,0 +1,410 @@
+{
+  "brand": "PuntoVenta",
+  "common": {
+    "search": "Buscar",
+    "noResults": "No se encontraron resultados",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "remove": "Quitar",
+    "add": "Agregar",
+    "all": "Todos",
+    "theme": "Tema",
+    "loading": "Cargando...",
+    "actions": "Acciones",
+    "today": "Hoy",
+    "of": "de"
+  },
+  "nav": {
+    "features": "Funciones",
+    "pricing": "Precios",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "login": "Entrar",
+    "getStarted": "Comenzar gratis",
+    "dashboard": "Panel"
+  },
+  "appNav": {
+    "operation": "Operación",
+    "inventory": "Inventario",
+    "insights": "Análisis",
+    "dashboard": "Panel",
+    "pdv": "Caja",
+    "sales": "Ventas",
+    "cash": "Caja efectivo",
+    "products": "Productos",
+    "suppliers": "Proveedores",
+    "reports": "Reportes",
+    "settings": "Configuración",
+    "logout": "Salir",
+    "collapse": "Contraer menú",
+    "notifications": "Notificaciones",
+    "proTitle": "Acción rápida",
+    "proDesc": "Iniciar nueva venta",
+    "openPdv": "Abrir caja"
+  },
+  "notifications": {
+    "lowStock": "Stock bajo: {{name}}",
+    "saleDone": "Venta {{name}} completada",
+    "cashOpen": "Caja abierta — {{name}}"
+  },
+  "auth": {
+    "loginTitle": "Entrar a PuntoVenta",
+    "loginSubtitle": "Accede a la caja y al inventario de tu tienda.",
+    "registerTitle": "Crear cuenta",
+    "registerSubtitle": "Empieza a vender en minutos.",
+    "email": "Correo",
+    "password": "Contraseña",
+    "name": "Nombre completo",
+    "store": "Nombre de la tienda",
+    "remember": "Mantener sesión",
+    "forgot": "¿Olvidaste la contraseña?",
+    "loginCta": "Entrar",
+    "registerCta": "Crear cuenta",
+    "loggingIn": "Entrando...",
+    "noAccount": "¿No tienes cuenta?",
+    "hasAccount": "¿Ya tienes una cuenta?",
+    "loginLink": "Entrar",
+    "loginError": "No se pudo entrar. Inténtalo de nuevo.",
+    "loginSuccess": "¡Bienvenido de nuevo!",
+    "registerSuccess": "¡Cuenta creada con éxito!",
+    "demoTitle": "Cuenta de demostración",
+    "demoHint": "Cualquier correo y contraseña funcionan en este demo.",
+    "terms": "Acepto los términos de uso"
+  },
+  "landing": {
+    "hero": {
+      "badge": "TPV + Inventario para retail",
+      "title": "El punto de venta completo para tu tienda",
+      "subtitle": "Vende rápido en el mostrador, controla el stock en tiempo real y cierra la caja sin complicaciones — todo en un solo sistema.",
+      "ctaPrimary": "Probar gratis",
+      "ctaSecondary": "Ver funciones",
+      "note": "Sin tarjeta de crédito. Configura en minutos."
+    },
+    "stats": {
+      "sales": "Ventas procesadas",
+      "stores": "Tiendas activas",
+      "uptime": "Disponibilidad",
+      "rating": "Valoración media"
+    },
+    "features": {
+      "title": "Todo lo que el mostrador necesita",
+      "subtitle": "Funciones pensadas para la rutina de quien vende todos los días.",
+      "pdv": { "title": "Caja ágil", "desc": "Lectura de código de barras, búsqueda instantánea y cobro en segundos." },
+      "stock": { "title": "Control de inventario", "desc": "Descuento automático en cada venta y alertas de stock mínimo." },
+      "cash": { "title": "Gestión de caja", "desc": "Apertura, retiro, ingreso y cierre con conciliación." },
+      "payments": { "title": "Múltiples pagos", "desc": "Efectivo, tarjeta y Pix con cálculo automático de cambio." },
+      "reports": { "title": "Reportes claros", "desc": "Ventas por período, categoría y método de pago." },
+      "offline": { "title": "Funciona sin conexión", "desc": "PWA instalable que sigue vendiendo aunque no haya internet." }
+    },
+    "how": {
+      "title": "Empieza en 3 pasos",
+      "step1": { "title": "Registra tus productos", "desc": "Importa o registra con precio, costo y stock." },
+      "step2": { "title": "Abre la caja", "desc": "Indica el monto inicial y empieza a vender." },
+      "step3": { "title": "Vende y monitorea", "desc": "Finaliza ventas y sigue los resultados en tiempo real." }
+    },
+    "cta": {
+      "title": "¿Listo para modernizar tu mostrador?",
+      "subtitle": "Únete a miles de comercios que venden más con PuntoVenta.",
+      "button": "Crear cuenta gratis"
+    },
+    "footer": {
+      "tagline": "Sistema de TPV e inventario para el retail moderno. Rápido, simple y completo.",
+      "rights": "Todos los derechos reservados.",
+      "docs": "Documentación",
+      "help": "Ayuda",
+      "privacy": "Privacidad"
+    }
+  },
+  "features": {
+    "title": "Funciones de PuntoVenta",
+    "subtitle": "Conoce en detalle todo lo que puedes hacer.",
+    "items": {
+      "pdv": { "title": "Pantalla de caja", "desc": "Pantalla de venta optimizada para teclado y lector de código de barras." },
+      "stock": { "title": "Inventario en tiempo real", "desc": "Controla entradas y salidas y nunca pierdas una venta por falta de producto." },
+      "suppliers": { "title": "Proveedores", "desc": "Mantén tus proveedores organizados y vinculados a los productos." },
+      "cash": { "title": "Sesiones de caja", "desc": "Control total de los movimientos de efectivo del día." },
+      "reports": { "title": "Reportes y métricas", "desc": "Mejores decisiones con datos de ventas siempre a mano." },
+      "multi": { "title": "Multi-idioma", "desc": "Portugués, inglés y español listos para usar." }
+    }
+  },
+  "pricing": {
+    "title": "Planes para cada tamaño de tienda",
+    "subtitle": "Elige el plan ideal y comienza hoy mismo.",
+    "monthly": "/mes",
+    "popular": "Más popular",
+    "cta": "Suscribir",
+    "plans": {
+      "starter": { "name": "Inicial", "price": "$0", "desc": "Para quien recién empieza.", "features": ["1 caja", "Hasta 100 productos", "Reportes básicos"] },
+      "pro": { "name": "Profesional", "price": "$29", "desc": "Para tiendas en crecimiento.", "features": ["3 cajas", "Productos ilimitados", "Reportes avanzados", "Soporte prioritario"] },
+      "business": { "name": "Empresarial", "price": "$59", "desc": "Para cadenas de tiendas.", "features": ["Cajas ilimitadas", "Multi-tienda", "Integraciones", "Gerente de cuenta"] }
+    }
+  },
+  "about": {
+    "title": "Acerca de PuntoVenta",
+    "subtitle": "Tecnología simple para que el comercio prospere.",
+    "body1": "Nacimos en el mostrador. Conocemos la prisa de la fila, lo importante que es no equivocarse con el cambio y cuánto importa saber exactamente qué hay en stock.",
+    "body2": "Por eso construimos un TPV rápido, confiable y fácil de usar — para que te enfoques en lo que importa: atender bien y vender más.",
+    "values": {
+      "speed": { "title": "Velocidad", "desc": "Cada segundo en la caja cuenta." },
+      "trust": { "title": "Confianza", "desc": "Tus datos siempre seguros." },
+      "care": { "title": "Cuidado", "desc": "Hecho junto a comercios reales." }
+    }
+  },
+  "contact": {
+    "title": "Contáctanos",
+    "subtitle": "Resuelve tus dudas o pide una demostración.",
+    "name": "Nombre",
+    "email": "Correo",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "send": "Enviar mensaje",
+    "sent": "¡Mensaje enviado! Te contactaremos pronto.",
+    "info": {
+      "email": "hola@puntoventa.com",
+      "phone": "+34 900 400 289",
+      "address": "Gran Vía, 1000 — Madrid, España"
+    }
+  },
+  "dashboard": {
+    "title": "Panel",
+    "subtitle": "Resumen de las ventas e inventario de hoy.",
+    "kpi": {
+      "daySales": "Ventas de hoy",
+      "avgTicket": "Ticket promedio",
+      "saleCount": "N.º de ventas",
+      "itemsSold": "Artículos vendidos"
+    },
+    "salesChart": "Ventas por período",
+    "salesChartSub": "Últimos 14 días",
+    "bestSellers": "Más vendidos",
+    "bestSellersSub": "Por cantidad",
+    "lowStock": "Stock bajo",
+    "lowStockSub": "Productos en el límite o por debajo del mínimo",
+    "recentSales": "Ventas recientes",
+    "viewAll": "Ver todas",
+    "allGood": "Stock saludable",
+    "allGoodDesc": "Ningún producto por debajo del mínimo.",
+    "unitsSold": "{{count}} u"
+  },
+  "pdv": {
+    "title": "Caja",
+    "searchPlaceholder": "Escanea el código de barras o busca por nombre / SKU…",
+    "shortcutHint": "Consejo: pulsa \"/\" para enfocar la búsqueda y Enter para agregar.",
+    "quickAdd": "Agregar rápido",
+    "cart": "Venta en curso",
+    "emptyCart": "Sin artículos",
+    "emptyCartDesc": "Escanea un producto o toca la cuadrícula para empezar.",
+    "items": "Artículos",
+    "subtotal": "Subtotal",
+    "discount": "Descuento",
+    "discountLabel": "Descuento ($)",
+    "total": "Total",
+    "amountReceived": "Monto recibido",
+    "exact": "Monto exacto",
+    "change": "Cambio",
+    "finalize": "Finalizar venta",
+    "clear": "Limpiar",
+    "newSale": "Nueva venta",
+    "print": "Imprimir",
+    "saleCompleted": "¡Venta completada!",
+    "noCashSession": "Caja cerrada — abre la caja para registrar ventas.",
+    "openCash": "Abrir caja"
+  },
+  "payment": {
+    "cash": "Efectivo",
+    "card": "Tarjeta",
+    "pix": "Pix"
+  },
+  "sales": {
+    "title": "Ventas",
+    "subtitle": "Historial de ventas de la tienda.",
+    "code": "Código",
+    "datetime": "Fecha / hora",
+    "operator": "Operador",
+    "items": "Artículos",
+    "payment": "Pago",
+    "total": "Total",
+    "status": {
+      "label": "Estado",
+      "completed": "Completada",
+      "refunded": "Reembolsada"
+    },
+    "filterPayment": "Pago",
+    "filterOperator": "Operador",
+    "filterPeriod": "Período",
+    "period": {
+      "all": "Todo el período",
+      "today": "Hoy",
+      "week": "7 días",
+      "month": "30 días"
+    },
+    "detail": "Detalle de la venta",
+    "viewDetail": "Ver detalle",
+    "subtotal": "Subtotal",
+    "discount": "Descuento",
+    "tendered": "Recibido",
+    "change": "Cambio",
+    "empty": "No se encontraron ventas"
+  },
+  "products": {
+    "title": "Productos e Inventario",
+    "subtitle": "Gestiona el catálogo y el stock de tu tienda.",
+    "new": "Nuevo producto",
+    "edit": "Editar producto",
+    "name": "Nombre",
+    "sku": "SKU",
+    "barcode": "Código de barras",
+    "category": "Categoría",
+    "price": "Precio de venta",
+    "cost": "Costo",
+    "stock": "Stock",
+    "minStock": "Stock mínimo",
+    "unit": "Unidad",
+    "margin": "Margen",
+    "status": "Estado",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "low": "Bajo",
+    "ok": "OK",
+    "outOfStock": "Agotado",
+    "lowStockOnly": "Solo stock bajo",
+    "adjustStock": "Ajustar stock",
+    "adjustHint": "Indica la cantidad a agregar (positivo) o quitar (negativo).",
+    "adjustment": "Cantidad",
+    "saved": "Producto guardado",
+    "stockAdjusted": "Stock actualizado",
+    "empty": "No se encontraron productos"
+  },
+  "categories": {
+    "beverages": "Bebidas",
+    "grocery": "Abarrotes",
+    "bakery": "Panadería",
+    "cleaning": "Limpieza",
+    "snacks": "Snacks",
+    "dairy": "Lácteos",
+    "hygiene": "Higiene",
+    "frozen": "Congelados"
+  },
+  "suppliers": {
+    "title": "Proveedores",
+    "subtitle": "Tus socios de abastecimiento.",
+    "new": "Nuevo proveedor",
+    "edit": "Editar proveedor",
+    "name": "Nombre",
+    "contact": "Contacto",
+    "email": "Correo",
+    "phone": "Teléfono",
+    "city": "Ciudad",
+    "products": "Productos",
+    "saved": "Proveedor guardado",
+    "empty": "No se encontraron proveedores"
+  },
+  "cash": {
+    "title": "Caja",
+    "subtitle": "Controla los movimientos de efectivo.",
+    "sessionTitle": "Sesión de caja",
+    "statusOpen": "Caja abierta",
+    "statusClosed": "Caja cerrada",
+    "openedAt": "Abierta el",
+    "opening": "Monto inicial",
+    "salesTotal": "Ventas (efectivo)",
+    "suprimentos": "Ingresos",
+    "sangrias": "Retiros",
+    "expected": "Esperado en caja",
+    "openTitle": "Abrir caja",
+    "openCta": "Abrir caja",
+    "openingAmount": "Monto inicial",
+    "closeTitle": "Cerrar caja",
+    "closeCta": "Cerrar caja",
+    "closingAmount": "Monto contado",
+    "closedTitle": "Caja cerrada",
+    "closedDesc": "Abre una nueva sesión para registrar ventas.",
+    "addMovement": "Nuevo movimiento",
+    "sangria": "Retiro",
+    "suprimento": "Ingreso",
+    "amount": "Monto",
+    "note": "Nota",
+    "movements": "Movimientos",
+    "type": "Tipo",
+    "noMovements": "Aún no hay movimientos",
+    "opened": "Caja abierta con éxito",
+    "closed": "Caja cerrada con éxito",
+    "movementAdded": "Movimiento registrado",
+    "movementType": {
+      "sale": "Venta",
+      "sangria": "Retiro",
+      "suprimento": "Ingreso"
+    }
+  },
+  "reports": {
+    "title": "Reportes",
+    "subtitle": "Análisis de ventas por período, categoría y pago.",
+    "salesByDay": "Ventas por día",
+    "salesByCategory": "Ventas por categoría",
+    "salesByPayment": "Ventas por método de pago",
+    "topProducts": "Productos más vendidos",
+    "totalRevenue": "Ingresos totales",
+    "totalSales": "Total de ventas",
+    "avgTicket": "Ticket promedio",
+    "itemsSold": "Artículos vendidos",
+    "product": "Producto",
+    "qty": "Cant.",
+    "revenue": "Ingresos",
+    "category": "Categoría",
+    "share": "Participación"
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Ajusta tu perfil, la tienda y las preferencias.",
+    "tabs": {
+      "profile": "Perfil",
+      "store": "Tienda",
+      "fiscal": "Impresión / Fiscal",
+      "notifications": "Notificaciones"
+    },
+    "profile": {
+      "title": "Datos del perfil",
+      "name": "Nombre",
+      "email": "Correo",
+      "role": "Cargo",
+      "saved": "Perfil actualizado"
+    },
+    "store": {
+      "title": "Datos de la tienda",
+      "name": "Nombre de la tienda",
+      "cnpj": "ID fiscal",
+      "phone": "Teléfono",
+      "address": "Dirección",
+      "currency": "Moneda",
+      "saved": "Tienda actualizada"
+    },
+    "fiscal": {
+      "title": "Impresión y fiscal",
+      "printer": "Imprimir recibo automáticamente",
+      "printerDesc": "Abre el diálogo de impresión al finalizar la venta.",
+      "fiscalNote": "Emitir comprobante fiscal",
+      "fiscalNoteDesc": "Integración simulada en este demo.",
+      "footer": "Mensaje del pie del recibo"
+    },
+    "notifications": {
+      "title": "Notificaciones",
+      "lowStock": "Alertas de stock bajo",
+      "lowStockDesc": "Avisar cuando un producto llegue al mínimo.",
+      "dailySummary": "Resumen diario de ventas",
+      "dailySummaryDesc": "Recibe un resumen al cerrar la caja."
+    },
+    "saved": "Cambios guardados"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "desc": "La página que buscas no existe o fue movida.",
+    "back": "Volver al panel",
+    "home": "Ir al inicio"
+  }
+}

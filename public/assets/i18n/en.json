@@ -1,0 +1,410 @@
+{
+  "brand": "PointSale",
+  "common": {
+    "search": "Search",
+    "noResults": "No results found",
+    "previous": "Previous",
+    "next": "Next",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "confirm": "Confirm",
+    "edit": "Edit",
+    "delete": "Delete",
+    "remove": "Remove",
+    "add": "Add",
+    "all": "All",
+    "theme": "Theme",
+    "loading": "Loading...",
+    "actions": "Actions",
+    "today": "Today",
+    "of": "of"
+  },
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Sign in",
+    "getStarted": "Get started",
+    "dashboard": "Dashboard"
+  },
+  "appNav": {
+    "operation": "Operation",
+    "inventory": "Inventory",
+    "insights": "Insights",
+    "dashboard": "Dashboard",
+    "pdv": "Checkout",
+    "sales": "Sales",
+    "cash": "Cash drawer",
+    "products": "Products",
+    "suppliers": "Suppliers",
+    "reports": "Reports",
+    "settings": "Settings",
+    "logout": "Log out",
+    "collapse": "Collapse menu",
+    "notifications": "Notifications",
+    "proTitle": "Quick action",
+    "proDesc": "Start a new sale",
+    "openPdv": "Open checkout"
+  },
+  "notifications": {
+    "lowStock": "Low stock: {{name}}",
+    "saleDone": "Sale {{name}} completed",
+    "cashOpen": "Drawer open — {{name}}"
+  },
+  "auth": {
+    "loginTitle": "Sign in to PointSale",
+    "loginSubtitle": "Access your store's checkout and inventory.",
+    "registerTitle": "Create account",
+    "registerSubtitle": "Start selling in minutes.",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full name",
+    "store": "Store name",
+    "remember": "Keep me signed in",
+    "forgot": "Forgot password?",
+    "loginCta": "Sign in",
+    "registerCta": "Create account",
+    "loggingIn": "Signing in...",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginLink": "Sign in",
+    "loginError": "Could not sign in. Please try again.",
+    "loginSuccess": "Welcome back!",
+    "registerSuccess": "Account created successfully!",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email and password work in this demo.",
+    "terms": "I agree to the terms of use"
+  },
+  "landing": {
+    "hero": {
+      "badge": "POS + Inventory for retail",
+      "title": "The complete point of sale for your store",
+      "subtitle": "Sell fast at the counter, track stock in real time and close the drawer without the headache — all in one system.",
+      "ctaPrimary": "Try for free",
+      "ctaSecondary": "See features",
+      "note": "No credit card. Set up in minutes."
+    },
+    "stats": {
+      "sales": "Sales processed",
+      "stores": "Active stores",
+      "uptime": "Uptime",
+      "rating": "Average rating"
+    },
+    "features": {
+      "title": "Everything the counter needs",
+      "subtitle": "Features built for the daily routine of people who sell every day.",
+      "pdv": { "title": "Fast checkout", "desc": "Barcode scanning, instant search and checkout in seconds." },
+      "stock": { "title": "Inventory control", "desc": "Automatic deduction on every sale and minimum-stock alerts." },
+      "cash": { "title": "Cash management", "desc": "Open, withdraw, top up and close with reconciliation." },
+      "payments": { "title": "Multiple payments", "desc": "Cash, card and Pix with automatic change calculation." },
+      "reports": { "title": "Clear reports", "desc": "Sales by period, category and payment method." },
+      "offline": { "title": "Works offline", "desc": "Installable PWA that keeps selling even without internet." }
+    },
+    "how": {
+      "title": "Get started in 3 steps",
+      "step1": { "title": "Add your products", "desc": "Import or add with price, cost and stock." },
+      "step2": { "title": "Open the drawer", "desc": "Enter the opening float and start selling." },
+      "step3": { "title": "Sell and track", "desc": "Finalize sales and follow results in real time." }
+    },
+    "cta": {
+      "title": "Ready to modernize your counter?",
+      "subtitle": "Join thousands of retailers selling more with PointSale.",
+      "button": "Create free account"
+    },
+    "footer": {
+      "tagline": "POS and inventory system for modern retail. Fast, simple and complete.",
+      "rights": "All rights reserved.",
+      "docs": "Documentation",
+      "help": "Help",
+      "privacy": "Privacy"
+    }
+  },
+  "features": {
+    "title": "PointSale features",
+    "subtitle": "Discover in detail everything you can do.",
+    "items": {
+      "pdv": { "title": "Checkout screen", "desc": "Sale screen optimized for keyboard and barcode scanner." },
+      "stock": { "title": "Real-time inventory", "desc": "Track ins and outs and never lose a sale to an out-of-stock item." },
+      "suppliers": { "title": "Suppliers", "desc": "Keep your suppliers organized and linked to products." },
+      "cash": { "title": "Cash sessions", "desc": "Full control of the day's cash movements." },
+      "reports": { "title": "Reports & metrics", "desc": "Better decisions with sales data always at hand." },
+      "multi": { "title": "Multi-language", "desc": "Portuguese, English and Spanish ready to use." }
+    }
+  },
+  "pricing": {
+    "title": "Plans for every store size",
+    "subtitle": "Pick the right plan and start today.",
+    "monthly": "/mo",
+    "popular": "Most popular",
+    "cta": "Subscribe",
+    "plans": {
+      "starter": { "name": "Starter", "price": "$0", "desc": "For those just starting out.", "features": ["1 register", "Up to 100 products", "Basic reports"] },
+      "pro": { "name": "Pro", "price": "$29", "desc": "For growing stores.", "features": ["3 registers", "Unlimited products", "Advanced reports", "Priority support"] },
+      "business": { "name": "Business", "price": "$59", "desc": "For store chains.", "features": ["Unlimited registers", "Multi-store", "Integrations", "Account manager"] }
+    }
+  },
+  "about": {
+    "title": "About PointSale",
+    "subtitle": "Simple technology for commerce to thrive.",
+    "body1": "We were born at the counter. We know the rush of the line, how important it is to get the change right, and how much it matters to know exactly what's in stock.",
+    "body2": "That's why we built a fast, reliable and easy-to-use POS — so you can focus on what matters: great service and more sales.",
+    "values": {
+      "speed": { "title": "Speed", "desc": "Every second at the register counts." },
+      "trust": { "title": "Trust", "desc": "Your data always secure." },
+      "care": { "title": "Care", "desc": "Built together with real retailers." }
+    }
+  },
+  "contact": {
+    "title": "Get in touch",
+    "subtitle": "Ask your questions or request a demo.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send message",
+    "sent": "Message sent! We'll be in touch soon.",
+    "info": {
+      "email": "hello@pointsale.com",
+      "phone": "+1 (555) 400-2892",
+      "address": "1000 Market St — San Francisco, CA"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Summary of today's sales and inventory.",
+    "kpi": {
+      "daySales": "Today's sales",
+      "avgTicket": "Average ticket",
+      "saleCount": "Sales count",
+      "itemsSold": "Items sold"
+    },
+    "salesChart": "Sales over time",
+    "salesChartSub": "Last 14 days",
+    "bestSellers": "Best sellers",
+    "bestSellersSub": "By quantity",
+    "lowStock": "Low stock",
+    "lowStockSub": "Products at or below minimum",
+    "recentSales": "Recent sales",
+    "viewAll": "View all",
+    "allGood": "Healthy stock",
+    "allGoodDesc": "No products below minimum.",
+    "unitsSold": "{{count}} units"
+  },
+  "pdv": {
+    "title": "Checkout",
+    "searchPlaceholder": "Scan the barcode or search by name / SKU…",
+    "shortcutHint": "Tip: press \"/\" to focus search and Enter to add.",
+    "quickAdd": "Quick add",
+    "cart": "Current sale",
+    "emptyCart": "No items",
+    "emptyCartDesc": "Scan a product or tap the grid to begin.",
+    "items": "Items",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "discountLabel": "Discount ($)",
+    "total": "Total",
+    "amountReceived": "Amount received",
+    "exact": "Exact amount",
+    "change": "Change",
+    "finalize": "Finalize sale",
+    "clear": "Clear",
+    "newSale": "New sale",
+    "print": "Print",
+    "saleCompleted": "Sale completed!",
+    "noCashSession": "Drawer closed — open the drawer to record sales.",
+    "openCash": "Open drawer"
+  },
+  "payment": {
+    "cash": "Cash",
+    "card": "Card",
+    "pix": "Pix"
+  },
+  "sales": {
+    "title": "Sales",
+    "subtitle": "Your store's sales history.",
+    "code": "Code",
+    "datetime": "Date / time",
+    "operator": "Operator",
+    "items": "Items",
+    "payment": "Payment",
+    "total": "Total",
+    "status": {
+      "label": "Status",
+      "completed": "Completed",
+      "refunded": "Refunded"
+    },
+    "filterPayment": "Payment",
+    "filterOperator": "Operator",
+    "filterPeriod": "Period",
+    "period": {
+      "all": "All time",
+      "today": "Today",
+      "week": "7 days",
+      "month": "30 days"
+    },
+    "detail": "Sale detail",
+    "viewDetail": "View detail",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "tendered": "Tendered",
+    "change": "Change",
+    "empty": "No sales found"
+  },
+  "products": {
+    "title": "Products & Inventory",
+    "subtitle": "Manage your store's catalog and stock.",
+    "new": "New product",
+    "edit": "Edit product",
+    "name": "Name",
+    "sku": "SKU",
+    "barcode": "Barcode",
+    "category": "Category",
+    "price": "Sale price",
+    "cost": "Cost",
+    "stock": "Stock",
+    "minStock": "Minimum stock",
+    "unit": "Unit",
+    "margin": "Margin",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "low": "Low",
+    "ok": "OK",
+    "outOfStock": "Out of stock",
+    "lowStockOnly": "Low stock only",
+    "adjustStock": "Adjust stock",
+    "adjustHint": "Enter the quantity to add (positive) or remove (negative).",
+    "adjustment": "Quantity",
+    "saved": "Product saved",
+    "stockAdjusted": "Stock updated",
+    "empty": "No products found"
+  },
+  "categories": {
+    "beverages": "Beverages",
+    "grocery": "Grocery",
+    "bakery": "Bakery",
+    "cleaning": "Cleaning",
+    "snacks": "Snacks",
+    "dairy": "Dairy",
+    "hygiene": "Hygiene",
+    "frozen": "Frozen"
+  },
+  "suppliers": {
+    "title": "Suppliers",
+    "subtitle": "Your supply partners.",
+    "new": "New supplier",
+    "edit": "Edit supplier",
+    "name": "Name",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "city": "City",
+    "products": "Products",
+    "saved": "Supplier saved",
+    "empty": "No suppliers found"
+  },
+  "cash": {
+    "title": "Cash drawer",
+    "subtitle": "Control your cash movements.",
+    "sessionTitle": "Cash session",
+    "statusOpen": "Drawer open",
+    "statusClosed": "Drawer closed",
+    "openedAt": "Opened at",
+    "opening": "Opening float",
+    "salesTotal": "Sales (cash)",
+    "suprimentos": "Top-ups",
+    "sangrias": "Withdrawals",
+    "expected": "Expected in drawer",
+    "openTitle": "Open drawer",
+    "openCta": "Open drawer",
+    "openingAmount": "Opening float",
+    "closeTitle": "Close drawer",
+    "closeCta": "Close drawer",
+    "closingAmount": "Counted amount",
+    "closedTitle": "Drawer closed",
+    "closedDesc": "Open a new session to record sales.",
+    "addMovement": "New movement",
+    "sangria": "Withdrawal",
+    "suprimento": "Top-up",
+    "amount": "Amount",
+    "note": "Note",
+    "movements": "Movements",
+    "type": "Type",
+    "noMovements": "No movements yet",
+    "opened": "Drawer opened successfully",
+    "closed": "Drawer closed successfully",
+    "movementAdded": "Movement recorded",
+    "movementType": {
+      "sale": "Sale",
+      "sangria": "Withdrawal",
+      "suprimento": "Top-up"
+    }
+  },
+  "reports": {
+    "title": "Reports",
+    "subtitle": "Sales analysis by period, category and payment.",
+    "salesByDay": "Sales by day",
+    "salesByCategory": "Sales by category",
+    "salesByPayment": "Sales by payment method",
+    "topProducts": "Top selling products",
+    "totalRevenue": "Total revenue",
+    "totalSales": "Total sales",
+    "avgTicket": "Average ticket",
+    "itemsSold": "Items sold",
+    "product": "Product",
+    "qty": "Qty",
+    "revenue": "Revenue",
+    "category": "Category",
+    "share": "Share"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Adjust your profile, store and preferences.",
+    "tabs": {
+      "profile": "Profile",
+      "store": "Store",
+      "fiscal": "Printing / Tax",
+      "notifications": "Notifications"
+    },
+    "profile": {
+      "title": "Profile details",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "saved": "Profile updated"
+    },
+    "store": {
+      "title": "Store details",
+      "name": "Store name",
+      "cnpj": "Tax ID",
+      "phone": "Phone",
+      "address": "Address",
+      "currency": "Currency",
+      "saved": "Store updated"
+    },
+    "fiscal": {
+      "title": "Printing and tax",
+      "printer": "Print receipt automatically",
+      "printerDesc": "Opens the print dialog when a sale is finalized.",
+      "fiscalNote": "Issue tax receipt",
+      "fiscalNoteDesc": "Simulated integration in this demo.",
+      "footer": "Receipt footer message"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "lowStock": "Low stock alerts",
+      "lowStockDesc": "Warn when a product reaches its minimum.",
+      "dailySummary": "Daily sales summary",
+      "dailySummaryDesc": "Receive a summary when closing the drawer."
+    },
+    "saved": "Changes saved"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you're looking for doesn't exist or was moved.",
+    "back": "Back to dashboard",
+    "home": "Go home"
+  }
+}
